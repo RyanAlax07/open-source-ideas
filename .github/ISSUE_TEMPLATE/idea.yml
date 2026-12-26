@@ -1,6 +1,5 @@
 name: Project idea
 description: Propose a useful open-source project with a clear first version
-labels: [idea]
 body:
   - type: markdown
     attributes:
