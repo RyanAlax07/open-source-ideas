@@ -1,0 +1,43 @@
+name: Project idea
+description: Propose a useful open-source project with a clear first version
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a focused idea that solves a real problem. Avoid pitches that depend on spam, dark patterns, or collecting data without consent.
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      description: A short working title.
+      placeholder: Tiny CI Replay
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Who is it for, and what problem do they have?
+      placeholder: Developers who need to reproduce a failing CI job locally.
+    validations:
+      required: true
+  - type: textarea
+    id: first-version
+    attributes:
+      label: What is the smallest useful first version?
+      placeholder: The one thing someone can do with the first release.
+    validations:
+      required: true
+  - type: textarea
+    id: shareable-moment
+    attributes:
+      label: What makes someone want to share or recommend it?
+      description: Describe the useful result—not a growth hack.
+    validations:
+      required: true
+  - type: textarea
+    id: guardrail
+    attributes:
+      label: What privacy, accessibility, or safety guardrail matters?
+      validations:
+        required: true
